@@ -1,0 +1,4 @@
+interface:
+  display_name: "U校园课程处理"
+  short_description: "处理 U 校园课程必修、页面操作、成绩核验与复习资料"
+  default_prompt: "使用 $u-campus-course 处理指定 U 校园单元的必修项目，并在提交后核对成绩与目录状态。"
